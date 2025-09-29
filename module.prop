@@ -1,0 +1,6 @@
+id=ksu-next-busybox-for-nethunter
+name=KSU Next BusyBox Symlink Module
+version=1.0
+versionCode=1
+author=AECORVA,NOVA
+description=Link KernelSU Next BusyBox for NetHunter
